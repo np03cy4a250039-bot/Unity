@@ -1,0 +1,8 @@
+Assets/
+.vscode
+Library/
+Temp/
+Build/
+Builds/
+Logs/
+UserSettings/
